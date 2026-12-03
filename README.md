@@ -5,7 +5,7 @@ A Finance analytics project that builds **Profit & Loss (P&L) statements** for A
 > All monetary values are in **INR** (shown in millions, "M").
 
 ## Project Objective
-To give finance and business stakeholders a clear view of AtliQ Hardwares' profitability by answering:
+To give finance and business stakeholders a clear view of AtliQ Hardwares profitability by answering:
 - How have **Net Sales, COGS and Gross Margin** changed year over year (FY2019 to FY2021)?
 - What is the **monthly and quarterly** pattern of sales and margin?
 - Which **markets** drive revenue, and which are the most and least profitable?
