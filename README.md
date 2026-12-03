@@ -1,4 +1,4 @@
-<img width="1460" height="1755" alt="pl_by_months" src="https://github.com/user-attachments/assets/74c1396c-f844-44f8-aa3e-c1a909972679" /># AtliQ Hardwares: Finance Analytics (P&L Reporting)
+# AtliQ Hardwares: Finance Analytics (P&L Reporting)
 
 A Finance analytics project that builds **Profit & Loss (P&L) statements** for AtliQ Hardwares, a consumer hardware company. The P&L is analyzed across three views: **Fiscal Year**, **Fiscal Months / Quarters**, and **Markets**. The reports were built in **Excel** using **Power Query** (data cleaning and transformation), **Power Pivot** (data model), **DAX measures** (calculations) and **Pivot Tables** (reporting), with Excel/CSV files as the data source.
 
@@ -16,9 +16,7 @@ To give finance and business stakeholders a clear view of AtliQ Hardwares' profi
 |---|--------|------|-------------|
 | 1 | **P&L by Fiscal Year** | [P&L Statement by_Fiscal_Year.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf) | Net Sales, COGS, GM and GM% for FY2019 to FY2021, with FY21 vs FY20 growth |
 | 2 | **P&L by Fiscal Months / Quarters** | [P&L Statement_by_Months.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Months.pdf) | Month-wise P&L (Sep to Aug) grouped into Q1 to Q4 for each fiscal year, plus YoY Net Sales comparison (21 vs 20, 20 vs 19) |
-| 3 | **P&L by Markets** | `P_L_Statement_by_Markets.pdf` | FY2021 P&L for 23 markets (Net Sales, COGS, GM, GM%) |
-
-**Filters available in the pivot reports:** market, region, sub_zone, division, customer.
+| 3 | **P&L by Markets** | [P&L_Statement by Markets.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Markets.pdf) | FY2021 P&L for 23 markets (Net Sales, COGS, GM, GM%) |
 
 ## Metrics and Definitions
 
