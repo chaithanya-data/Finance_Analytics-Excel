@@ -15,7 +15,7 @@ To give finance and business stakeholders a clear view of AtliQ Hardwares' profi
 | # | Report | File | Description |
 |---|--------|------|-------------|
 | 1 | **P&L by Fiscal Year** | `P_L_Statement_by_Fiscal_Year.pdf` | Net Sales, COGS, GM and GM% for FY2019 to FY2021, with FY21 vs FY20 growth |
-| 2 | **P&L by Fiscal Months / Quarters** | `P_L_Statement_by_Months.pdf` | Month-wise P&L (Sep to Aug) grouped into Q1 to Q4 for each fiscal year, plus YoY Net Sales comparison (21 vs 20, 20 vs 19) |
+| 2 | **P&L by Fiscal Months / Quarters** | [P&L Statement_by_Months.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Months.pdf) | Month-wise P&L (Sep to Aug) grouped into Q1 to Q4 for each fiscal year, plus YoY Net Sales comparison (21 vs 20, 20 vs 19) |
 | 3 | **P&L by Markets** | `P_L_Statement_by_Markets.pdf` | FY2021 P&L for 23 markets (Net Sales, COGS, GM, GM%) |
 
 **Filters available in the pivot reports:** market, region, sub_zone, division, customer.
