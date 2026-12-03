@@ -1,4 +1,4 @@
-# AtliQ Hardwares: Finance Analytics (P&L Reporting)
+<img width="1460" height="1755" alt="pl_by_months" src="https://github.com/user-attachments/assets/74c1396c-f844-44f8-aa3e-c1a909972679" /># AtliQ Hardwares: Finance Analytics (P&L Reporting)
 
 A Finance analytics project that builds **Profit & Loss (P&L) statements** for AtliQ Hardwares, a consumer hardware company. The P&L is analyzed across three views: **Fiscal Year**, **Fiscal Months / Quarters**, and **Markets**. The reports were built in **Excel** using **Power Query** (data cleaning and transformation), **Power Pivot** (data model), **DAX measures** (calculations) and **Pivot Tables** (reporting), with Excel/CSV files as the data source.
 
@@ -14,7 +14,7 @@ To give finance and business stakeholders a clear view of AtliQ Hardwares' profi
 
 | # | Report | File | Description |
 |---|--------|------|-------------|
-| 1 | **P&L by Fiscal Year** | `P_L_Statement_by_Fiscal_Year.pdf` | Net Sales, COGS, GM and GM% for FY2019 to FY2021, with FY21 vs FY20 growth |
+| 1 | **P&L by Fiscal Year** | [P&L Statement by_Fiscal_Year.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf) | Net Sales, COGS, GM and GM% for FY2019 to FY2021, with FY21 vs FY20 growth |
 | 2 | **P&L by Fiscal Months / Quarters** | [P&L Statement_by_Months.pdf](https://github.com/chaithanya-data/Finance_Analytics-Excel/blob/main/P%26L%20Statement%20by%20Months.pdf) | Month-wise P&L (Sep to Aug) grouped into Q1 to Q4 for each fiscal year, plus YoY Net Sales comparison (21 vs 20, 20 vs 19) |
 | 3 | **P&L by Markets** | `P_L_Statement_by_Markets.pdf` | FY2021 P&L for 23 markets (Net Sales, COGS, GM, GM%) |
 
@@ -24,7 +24,7 @@ To give finance and business stakeholders a clear view of AtliQ Hardwares' profi
 
 | Metric | Definition |
 |--------|------------|
-| **Net Sales** | Gross sales less pre- and post-invoice deductions |
+| **Net Sales** | Gross sales - pre and post_invoice deductions |
 | **COGS** | Cost of Goods Sold (manufacturing + freight + other costs) |
 | **GM (Gross Margin)** | Net Sales − COGS |
 | **GM %** | Gross Margin ÷ Net Sales × 100 |
@@ -64,5 +64,21 @@ To give finance and business stakeholders a clear view of AtliQ Hardwares' profi
 - **Highest GM%:** New Zealand (48.2%), Japan (46.5%), United Kingdom (45.1%), France (43.2%).
 - **Lowest GM%:** Germany (26.2%), Norway (29.5%), Austria and Italy (30.1%).
 - **India**, the largest market, has a GM% of **32.0%**, below the company average of 36.4%. This is an opportunity to improve cost or pricing.
+
+## Screenshots
+
+### 1. P&L by Fiscal Year
+<img width="1242" height="694" alt="pl_by_fiscal_year" src="https://github.com/user-attachments/assets/793a9edd-50af-485f-8215-898038f4b25f" />
+
+
+### 2. P&L by Fiscal Months / Quarters
+<img width="1460" height="1755" alt="pl_by_months" src="https://github.com/user-attachments/assets/78b14d09-f6a3-46d7-a616-eb8b59e59eeb" />
+
+
+### 3. P&L by Markets (FY2021)
+<img width="1238" height="1494" alt="pl_by_markets" src="https://github.com/user-attachments/assets/efa4970c-8ed7-4f4d-b3a1-84b9f66da57b" />
+
+
+
 
 
